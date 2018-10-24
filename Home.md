@@ -10,3 +10,11 @@ To use stickyex:
 
 This will run the program. It will take a second to return and you will be back to the Terminal prompt.
 Your files will have been exported to Documents/stickyex
+
+You can run stickex as many times as you like and new files will be created for new notes. It will overwrite the files it previously exported.
+
+Stickyex uses a file name that begins with the string, "STICKY-", then is followed by a file name and a number. The number increments for each note. The file name is obtained by the first 40 alphanumeric characters from the start of the note.
+
+BUGS:
+Not all formatting codes are stripped from the notes. Sometimes garbage appears in some notes. Notes that contain pure text are handled correctly.
+
