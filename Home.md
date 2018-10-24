@@ -16,5 +16,5 @@ You can run stickex as many times as you like and new files will be created for 
 Stickyex uses a file name that begins with the string, "STICKY-", then is followed by a file name and a number. The number increments for each note. The file name is obtained by the first 40 alphanumeric characters from the start of the note.
 
 BUGS:
-Not all formatting codes are stripped from the notes. Sometimes garbage appears in some notes. Notes that contain pure text are handled correctly.
+Not all formatting codes are stripped from the notes. Sometimes garbage appears in some of the exported files which can create illegible file names when these codes appear at the top of a note. Notes that contain pure text are handled correctly.
 
